@@ -1,5 +1,5 @@
-Tags: [[_Python]] [[__Programming_languages]] [[__Software_Engineering]]
-#Python #ProgrammingLanguages #SoftwareEngineering 
+Tags: [[_Python]] [[__Programming_languages]] 
+#Python #ProgrammingLanguages 
 
 # Instance methods — normal methods
 Normal methods without any decorator:

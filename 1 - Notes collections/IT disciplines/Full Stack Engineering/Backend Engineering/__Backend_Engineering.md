@@ -47,10 +47,14 @@ Full Stack Engineering fundamentals helpful to understand frontend:
 	1. [[Backend Engineering - Running an API]]
 	2. [[Backend Engineering - API endpoint, route and handler]]
 	3. [[Backend Engineering - API (HTTP, gRPC, etc.) server]]
+## API servers
+### HTTP servers
+1. [[Backend Engineering - 2 main types of HTTP servers]]
 ## API design
 1. [[Backend Engineering - API design principles]]
-	1. [[Backend Engineering - Bulk endpoints]]
-	2. [[Backend Engineering - API versioning]]
+	1. [[Backend Engineering - API design principles - API documentation]]
+	2. [[Backend Engineering - Bulk endpoints]]
+	3. [[Backend Engineering - API versioning]]
 2. [[Backend Engineering - API architectures]]
 	1. [[Backend Engineering - API architectures - REST]]
 	2. [[Backend Engineering - API architectures - GraphQL]]
@@ -86,22 +90,26 @@ Full Stack Engineering fundamentals helpful to understand frontend:
 			2. [[Software Engineering - Fault tolerance - Circuit breakers]]
 # Distributed systems
 1. [[Backend Engineering - Distributed systems]]
-	1. [[Backend Engineering - Fault tolerance - Distributed systems]]
-		1. [[Backend Engineering - Distributed systems - Partial failures]]
-		2. [[Backend Engineering - Distributed systems - Consensus]]
+	1. Important (commonly used):
+	2. [[Backend Engineering - Fault tolerance - Distributed systems]]
+		1. Important (commonly used):
+		2. [[Backend Engineering - Distributed systems - Partial failures]]
+		3. Less important (less commonly used):
+		4. [[Backend Engineering - Distributed systems - Consensus]]
 			1. [[Backend Engineering - Distributed systems - FLP impossibility]]
-	2. [[Backend Engineering - Distributed systems - Service discovery]]
-	3. [[Backend Engineering - Distributed systems - CAP theorem]]
-	4. [[Backend Engineering - Distributed systems - Backpressure]]
-	5. [[Backend Engineering - Distributed systems - Load balancing]]
-	6. [[Backend Engineering - Distributed systems - Clock (time) synchronization]]
-	7. [[Backend Engineering - Distributed systems - Logical clocks (timestamps)]]
+	3. [[Backend Engineering - Distributed systems - Service discovery]]
+	4. [[Backend Engineering - Distributed systems - CAP theorem]]
+	5. [[Backend Engineering - Distributed systems - Backpressure]]
+	6. [[Backend Engineering - Distributed systems - Load balancing]]
+	7. Less important (less commonly used):
+	8. [[Backend Engineering - Distributed systems - Clock (time) synchronization]]
+	9. [[Backend Engineering - Distributed systems - Logical clocks (timestamps)]]
 		1. [[Backend Engineering - Distributed systems - Lamport logical clock]]
 		2. [[Backend Engineering - Distributed systems - Vector clocks]]
-	8. [[Backend Engineering - Distributed systems - Conflict resolution]]
+	10. [[Backend Engineering - Distributed systems - Conflict resolution]]
 		1. [[Backend Engineering - Conflict resolution - Last Write Wins (LWW)]]
 		2. [[Backend Engineering - Conflict resolution - CRDTs (Conflict-free Replicated Data Types)]]
-	9. [[Backend Engineering - Distributed systems - Reconcilliation]]
+	11. [[Backend Engineering - Distributed systems - Reconcilliation]]
 ## Data Consistency Patterns
 1. [[Backend Engineering - Distributed systems - Data Consistency Patterns (distributed transactions)]]
 	1. [[Backend Engineering - Data Consistency Patterns - Consistency boundaries]]

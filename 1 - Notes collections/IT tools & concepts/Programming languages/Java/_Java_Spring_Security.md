@@ -12,13 +12,19 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring]] [[_Java_Spring_Secu
 5. [[Java Spring Security - SecurityContextHolder]]
 6. [[Java Spring Security - `@AuthenticationPrincipal`]]
 7. [[Java Spring Security - Security configuration]]
-8. [[Java Spring Security - Defining security rules (`SecurityFilterChain`)]]
-	1. [[Java Spring Security - `SecurityFilterChain` - Filters]]
+8. [[Java Spring Security - `SecurityFilterChain`]]
+	1. [[Java Spring Security - `SecurityFilterChain` - Filter types]]
+		1. [[Java Spring Security - `SecurityFilterChain` - Logout filter]]
+	2. [[Java Spring Security - `SecurityFilterChain` - Creating a custom filter]]
+	3. [[Java Spring Security - `SecurityFilterChain` - Configuration methods]]
 9. [[Java Spring Security - `UserDetailsService` - Loading user data]]
 10. [[Java Spring Security - `User` (`UserDetails`) class]]
 11. [[Java Spring Security - `PasswordEncoder`]]
 12. [[Java Spring Security - User entity and repository]]
-13. [[Java Spring Security - `OncePerRequestFilter`]]
+13. [[Java Spring Security - Authentication and authorization exception handling]]
+	1. [[Java Spring Security - Exception classes]]
+	2. [[Java Spring Security - Exception handling - `AuthenticationEntryPoint`]]
+	3. [[Java Spring Security - Exception handling - `AccessDeniedHandler`]]
 # Authentication with JWT and a custom filter
 1. [[Java Spring Security - Authentication with JWT and a custom filter]]
 	1. Classes:
@@ -26,14 +32,12 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring]] [[_Java_Spring_Secu
 		2. [[Java Spring Security - Authentication with JWT and a custom filter - `JwtService`]]
 		3. [[Java Spring Security - Authentication with JWT and a custom filter - `UserRepository`]]
 		4. [[Java Spring Security - Authentication with JWT and a custom filter - `UserDetailsService`]]
-		5. [[Java Spring Security - Authentication with JWT and a custom filter - ]]
-		6. [[Java Spring Security - Authentication with JWT and a custom filter - ]]
-		7. [[Java Spring Security - Authentication with JWT and a custom filter - ]]
 	2. Flow overview:
 		1. [[Java Spring Security - Authentication with JWT and a custom filter - `SecurityFilterChain`]]
 		2. [[Java Spring Security - Authentication with JWT and a custom filter - JWT filter]]
 		3. [[Java Spring Security - Authentication with JWT and a custom filter - Providing user data in a route using `@AuthenticationPrincipal`]]
 		4. [[Java Spring Security - Authentication with JWT and a custom filter - Registration & login routes]]
+
 # Questions
 - 
 # Other topics to explore

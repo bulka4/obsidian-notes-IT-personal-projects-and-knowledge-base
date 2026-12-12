@@ -1,5 +1,5 @@
-Tags: [[_Python]] [[__Programming_languages]] [[__Software_Engineering]]
-#Python #ProgrammingLanguages #SoftwareEngineering 
+Tags: [[_Python]] [[__Programming_languages]] 
+#Python #ProgrammingLanguages 
 
 # Introduction
 Python decorators are functions used to modify or extend the behavior of another function or class without changing its code.

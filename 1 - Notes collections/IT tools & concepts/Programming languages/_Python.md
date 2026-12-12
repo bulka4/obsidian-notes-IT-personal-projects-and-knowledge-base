@@ -1,5 +1,5 @@
-Tags: [[_Python]] [[__Programming_languages]] [[__Software_Engineering]]
-#Python #ProgrammingLanguages #SoftwareEngineering 
+Tags: [[_Python]] [[__Programming_languages]] 
+#Python #ProgrammingLanguages 
 
 # Introduction
 1. [[Useful Python scripts]]

@@ -27,7 +27,7 @@ public class CustomUserDetailsService implements UserDetailsService {
 ```
 
 The method returns `UserDetails` ([[Java Spring Security - `User` (`UserDetails`) class|link]]), another Spring Security interface.
-# `AuthenticationManager`
+# Use case - `AuthenticationManager`
 When we use `AuthenticationManager` to login ([[Java Spring Security - Logging in using `AuthenticationManager` and `UsernamePasswordAuthenticationToken`|link]]), then it automatically uses the `UserDetailsService`.
 # Example
 ```java

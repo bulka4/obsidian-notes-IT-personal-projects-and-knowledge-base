@@ -42,3 +42,5 @@ An important detail: `@RestController` is effectively a combination of two annot
 - `DELETE /api/tasks/123`    
 
 You can think of it as a common URL prefix.
+# Routes
+To define routes, we can use annotations like `@GetMapping`. More information about it can be found here - [[Java Spring MVC - Rest Controllers - Creating routes (`@GetMapping`)]].

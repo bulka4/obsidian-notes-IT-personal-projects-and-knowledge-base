@@ -7,7 +7,7 @@ Spring provides the `@AuthenticationPrincipal` annotation ([[Java - Annotations|
 @AuthenticationPrincipal AuthenticatedUser currentUser
 ```
 
-that is used in an endpoint definition ([[Java Spring MVC - Rest Controllers - Mapping HTTP requests to Java methods (`@GetMapping`)|link]]), for example:
+that is used in an endpoint definition ([[Java Spring MVC - Rest Controllers - Creating routes (`@GetMapping`)|link]]), for example:
 ```java
 @RestController
 @RequestMapping("/api/tasks")

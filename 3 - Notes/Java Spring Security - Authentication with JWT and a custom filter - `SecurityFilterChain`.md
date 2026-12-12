@@ -2,7 +2,7 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring]] [[_Java_Spring_Secu
 #Java #ProgrammingLanguages #JavaSpring #JavaSpeingSecurity 
 
 # Introduction
-The `SecurityFilterChain` ([[Java Spring Security - Defining security rules (`SecurityFilterChain`)|link]]) defines how every HTTP request is handled before it reaches a route (i.e. REST controller method ([[Java Spring MVC - Rest Controllers - Mapping HTTP requests to Java methods (`@GetMapping`)|link]]), a logic for handling a specific HTTP method for a specific endpoint).
+The `SecurityFilterChain` ([[Java Spring Security - `SecurityFilterChain`|link]]) defines how every HTTP request is handled before it reaches a route (i.e. REST controller method ([[Java Spring MVC - Rest Controllers - Creating routes (`@GetMapping`)|link]]), a logic for handling a specific HTTP method for a specific endpoint).
 
 For example:
 ```java

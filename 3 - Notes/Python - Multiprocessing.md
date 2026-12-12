@@ -1,5 +1,5 @@
-Tags: [[_Python]] [[__Programming_languages]] [[__Software_Engineering]]
-#Python #ProgrammingLanguages #SoftwareEngineering 
+Tags: [[_Python]] [[__Programming_languages]] 
+#Python #ProgrammingLanguages 
 
 # Introduction
 **Multiprocessing** is a way to run multiple processes in parallel on different CPU cores, where each process has its own memory space and Python interpreter.

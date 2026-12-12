@@ -59,4 +59,4 @@ function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
 </form>
 ```
 ## Get input data for the event handler `onsubmit`
-To access input values in the `handleSubmit` function, we can use the `event.currentTarget` attribute and `FormData` API like in standard HTML (explained here - [[HTML - Submit a form|link]]) or the `useState` hook ([[React - useState hook|link]]) like shown in the example above.
+To access input values in the `handleSubmit` function, we can use the `event.currentTarget` attribute and `FormData` API like in standard HTML (explained here - [[HTML - Submit a form|link]]) or the `useState` hook ([[React - The `useState` hook|link]]) like shown in the example above.

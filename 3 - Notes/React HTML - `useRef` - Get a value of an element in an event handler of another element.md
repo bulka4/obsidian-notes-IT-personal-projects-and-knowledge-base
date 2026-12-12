@@ -20,7 +20,7 @@ return (
 );
 ```
 # Using `useState`
-Using `useState` hook ([[React - useState hook|link]]):
+Using `useState` hook ([[React - The `useState` hook|link]]):
 ```javascript
 const [value, setValue] = useState("");
 

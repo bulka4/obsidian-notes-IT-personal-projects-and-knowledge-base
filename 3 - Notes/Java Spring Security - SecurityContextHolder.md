@@ -27,7 +27,7 @@ For example, Spring Security can now:
 - Allow access to endpoints requiring authentication.
 - Provide the current user data in:
 	- an endpoint through `@AuthenticationPrincipal` ([[Java Spring Security - `@AuthenticationPrincipal`|link]]).
-	- filters used in `SecurityFilterChain` ([[Java Spring Security - `SecurityFilterChain` - Filters|link]])
+	- filters used in `SecurityFilterChain` ([[Java Spring Security - `SecurityFilterChain`|link]])
 - Check the user's authorities when performing authorization.
 # Example authentication flow using `SecurityContextHolder`
 Example authentication flow using `SecurityContextHolder` is described here - [[Java Spring Security - Authentication with JWT and a custom filter]].

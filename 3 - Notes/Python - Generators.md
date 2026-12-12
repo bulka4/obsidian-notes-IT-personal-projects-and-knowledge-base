@@ -1,5 +1,5 @@
-Tags: [[_Python]] [[__Programming_languages]] [[__Software_Engineering]]
-#Python #ProgrammingLanguages #SoftwareEngineering 
+Tags: [[_Python]] [[__Programming_languages]] 
+#Python #ProgrammingLanguages 
 
 # Introduction
 Python generators are a way to create iterators ([[Python - Iterators|link]]) that produce values lazily, meaning they generate items one at a time instead of storing everything in memory.

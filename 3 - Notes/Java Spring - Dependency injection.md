@@ -2,7 +2,9 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring]]
 #Java #ProgrammingLanguages #JavaSpring 
 
 # Introduction
-Instead of manually creating an object of a class and using it as an argument for a constructor in another class:
+When a method needs and argument of some class (a dependency class), we don't need to create an object of that dependency class and pass it to this method but Spring can do this automatically instead.
+
+For example, when we have a class whose constructor has arguments of some classes:
 ```java
 public class UserController {
     private final UserService userService;
@@ -16,7 +18,10 @@ public class UserController {
         this.userRepository = userRepository;
     }
 }
+```
 
+we don't need to create objects of those classes and pass them as arguments:
+```java
 UserService userService = new UserService();
 UserRepository userRepository = new UserRepository();
 UserController userController = new UserController(
@@ -25,7 +30,21 @@ UserController userController = new UserController(
 );
 ```
 
-We can register those objects as beans ([[Java Spring - Bean|link]]):
+We can just create an object of the `UserController` class:
+```java
+UserController userController = new UserController(
+	userService,
+	userRepository
+);
+```
+
+and objects used as arguments `userService` and `userRepository` will be created automatically.
+# When we can use it (requirements)
+In order for this to work, dependency classes (`UserService` and `UserRepository`) and the method where we use them need to be registered as beans ([[Java Spring - Bean|link]]).
+
+If we want to inject dependencies into a constructor method, then the class of that constructor needs to be registered as a bean.
+
+For example:
 ```java
 // Register `UserController` as a bean by using the `@Component` annotation
 @Component
@@ -54,5 +73,5 @@ public class UserRepository {
     }
 }
 ```
-
-and then, Spring will automatically create objects of the `UserRepository` and `UserService` classes, and use them to create an object of the `UserController` class.
+# Interfaces (`@Primary` and `@Qualifier`)
+[[Java Spring - Dependency injection - Interfaces (`@Primary` and `@Qualifier`)]]

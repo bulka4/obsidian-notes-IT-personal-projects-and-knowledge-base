@@ -1,6 +1,8 @@
-This is a collection of documents related to Azure cloud platform.
+Tags: [[__DevOps]], [[__Infrastructure_Engineering]], [[__Cloud]]
+#DevOps #InfrastructureEngineering #Cloud 
 
 # Introduction
+This is a collection of documents related to Azure cloud platform.
 1. [[Azure - Service Principal]]
 2. [[Azure App Service]]
 	1. [[Azure App Service - App deployment]]

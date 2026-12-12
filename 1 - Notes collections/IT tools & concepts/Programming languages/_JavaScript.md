@@ -3,17 +3,34 @@ Tags: [[_JavaScript]] [[__Programming_languages]]
 
 # Introduction
 1. [[JavaScript - Benefits and drawbacks]]
-2. [[JavaScript - Events]]
-	1. [[JavaScript - EventEmitter]]
-3. [[JavaScript - Importing modules]]
+2. [[JavaScript - Importing modules]]
 	1. [[JavaScript - Caching modules]]
-4. [[JavaScript - User authentication]]
+# Other features
+1. [[JavaScript - `localStorage` - Storing data in a browser]]
+# Authentication
+1. [[JavaScript - User authentication]]
 	1. [[JavaScript - User authentication - Passport library]]
+# Events
+1. [[JavaScript - Events]]
+	1. [[JavaScript - EventEmitter]]
+# Making HTTP requests
+1. [[JavaScript - Making HTTP requests - `fetch`]]
+	1. [[JavaScript - Making HTTP requests - `fetch` - Reading data]]
 # Working with HTML
 1. [[JavaScript - Functions returning HTML]]
 # Syntax and variables
 1. [[JavaScript - Include all list's elements in a new list]]
-2. [[JavaScript - Adding or overwriting a property of an object]]
+2. Objects:
+	1. [[JavaScript - Objects - Adding properties]]
+	2. [[JavaScript - Objects - Duplicated properties (overwriting)]]
+# Asynchronous programming
+1. [[JavaScript - Asynchronous functions]]
+2. [[JavaScript - Coordinating multiple asynchronous operations]]
+	1. [[JavaScript - `Promise.all()`]]
+	2. [[JavaScript - `Promise.allSettled()`]]
+	3. [[JavaScript - `Promise.race()`]]
+# Debugging
+1. [[JavaScript - Debugging - Logging]]
 
 # Topics to explore
 1. EventEmitter

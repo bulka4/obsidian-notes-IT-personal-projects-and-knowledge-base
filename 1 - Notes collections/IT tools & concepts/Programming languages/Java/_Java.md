@@ -9,9 +9,11 @@ This is a collection of documents related to Java.
 3. [[Java - Heap size]]
 4. [[Java - Maven package manager]]
 	1. [[Java - Maven package manager - `pom.xml` file]]
+	2. [[Java - Maven - Compile a JAR and run an app]]
 5. [[Java - JVM]]
 6. [[Java - JDK]]
 7. [[Java, Kotlin and Scala - Relation]]
+8. [[Java - Packages and importing]]
 # Benefits and drawbacks
 1. [[Java vs Python]]
 2. [[Java benefits - Developing large applications]]
@@ -25,7 +27,8 @@ This is a collection of documents related to Java.
 2. [[Java - Complier]]
 3. [[Java - Ternary operator]]
 4. [[Java - Switch case]]
-5. [[Java - Scanner - Input and output streams - `System.in` & `System.out`]]
+5. [[Java - Streams]]
+	1. [[Java - Scanner - Input and output streams - `System.in` & `System.out`]]
 6. [[Java - Logical operators]]
 7. [[Java - IDEs - Support for large codebases and refactoring]]
 8. [[Java - Concurrency
@@ -74,21 +77,23 @@ This is a collection of documents related to Java.
 4. [[Java - Arrays]]
 	1. [[Java - ArrayList]]
 	2. [[Java - Searching an array]]
-5. [[Java - Stream]]
+5. [[Java - Stream variable]]
 6. [[Java - Casting variables]]
 7. [[Java - HashMap]]
-# Spring
+# Java tools
+## Spring
 [[_Java_Spring]]
+## Servlet API
+[[_Java_Servlet]]
+## Others
+### Concurrency tools
+1. [[Java - Concurrency tools - AtomicInteger]]
+2. [[Java - Concurrency tools - Synchronized]]
+3. [[Java - Concurrency tools - Semaphores]]
+# Debugging
+1. [[Java - Debugging - Logging]]
 # Questions
-- how to create authenticated user's principal, store it in a security context and pass to a controller using `@AuthenticationPrincipal`?
-
-For later:
-- Java Spring transactions
-
-About my app:
-- How the `TaskRepository` object is created in my app? How Spring creates and manages dependency objects?
-- How `@AuthenticationPrincipal AuthenticatedUser currentUser` works, in the `TaskController.java`? How Spring creates the `currentUser` argument?
-- What is the `UserDetailsService` class?
+- What are proxies?
 # To learn more about
 - The last 3 sections here - [[Java - HashMap]] 
 - How to create our own method parameter annotation - [[Java - Methods]]

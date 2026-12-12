@@ -1,5 +1,5 @@
-Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring_Data]]
-#Java #ProgrammingLanguages #JavaSpringData 
+Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring_Data]] [[_Java_Spring]]
+#Java #ProgrammingLanguages #JavaSpringData #JavaSpring 
 
 # Introduction
 1. [[Java Spring Data - Introduction]]
@@ -11,6 +11,7 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring_Data]]
 	2. [[Java Spring Data JPA - Entity - Specifying columns]]
 	3. [[Java Spring Data JPA - Entity - `@Enumerated`]]
 	4. [[Java Spring Data JPA - Entity - Relationships (`@JoinColumn`)]]
-2. [[Java JPA - Entity - ]]
-3. [[Java JPA - Entity - ]]
-4. [[Java JPA - Entity - ]]
+# Concurrency
+1. [[Java Spring Data - Optimistic locking with `@Version`]]
+2. [[Java Spring Data - Pessimistic locking with `@Lock`]]
+3. [[Java Spring Data - Transaction isolation]]

@@ -1,39 +1,85 @@
 Tags: [[__My_projects]]
 #MyProjects 
 
+# To do next
+- think about concurrent processing of multiple tasks
 # Backend operations to implement
-1. Authentication
-	- User registration
-	- User login
-	- User logout
-	- Token/session validation
-	- Password hashing and verification
-2. User management
+1. User management
 	- Get current user information
 	- Update user profile
 	- Delete user account
-3. Task management (CRUD)
-	- Create a task
-	- Get all tasks belonging to the authenticated user
-	- Get a specific task
-	- Update task (title, description, status)
-	- Delete a task
-4. Additional operations
+2. Additional operations
 	- Filter tasks by status
 	- Search tasks by title
 	- Sort tasks (e.g. by creation date)
 	- Pagination (retrieve tasks in batches)
-5. Backend infrastructure
-	- Input validation
-	- Authorization (users can only access their own tasks)
+3. Backend infrastructure
 	- Error handling (fault tolerance)
-	- Logging
+	- Logging (metrics, logs, traces)
 	- API documentation (OpenAPI/Swagger)
-6. use async programming to allow executing multiple operations concurrently, for example:
-	- loading multiple datasets using `Promise.all()` (e.g. user tasks, profile, notification count)
-	- allow users to perform multiple operations at the same time (e.g. Add a task, Update  task's status, Delete a task). Each operation could make an independent API request which are async `async function updateTask() {await fetch("/api/tasks/${id}", ...}`.
-7. Develop some plugins
-8. Dependency management (e.g. dependency injection)
+4. Develop some plugins
+5. Dependency management (e.g. dependency injection)
+# Frontend
+## Error handling
+potentially:
+- remove displaying error in the `TaskList` component as the `addTask` function errors are handled in the `App` component.
+- or handle errors from the `addTask` only in the `TaskList` component using the same `handleApiError` function from the `App` component. Then, the `TaskList` component will have access to the states of the `App` component and will be able to modify them through the `handleApiError` function. 
+# Concurrent processing of multiple tasks
+[[To do list app using different languages and frameworks - Further development - Concurrency]]
+## Handling too many incoming requests
+This is another thing I'd definitely implement.
+
+Imagine 10,000 requests arrive within a few seconds.
+
+You don't want to create an unlimited number of threads or overload your database.
+
+Introduce several mechanisms.
+### 1. Thread pool
+Use a bounded thread pool ([[Java Spring - Creating a thread pool with `@Async`|link]]) to limit concurrent execution.
+
+For example:
+```
+Incoming requests: 10,000
+
+Worker threads: 20
+Maximum queued requests: 100
+
+Remaining requests:
+  Rejected or deferred
+```
+
+In Spring MVC, learn how request handling uses the servlet container's thread pool. Then experiment with a separate `ThreadPoolExecutor` for background tasks.
+### 2. Semaphores
+Use semaphores ([[Java - Concurrency tools - Semaphores|link]]) to limit number of threads that can access database at the same time.
+### 3. Rate limiting
+Limit requests per user or API key.
+
+For example:
+```
+Maximum 100 requests per minute per user.
+```
+
+You can implement a token bucket algorithm or use Bucket4j.
+### 4. Backpressure
+Suppose background tasks are arriving faster than workers can process them.
+
+Use bounded queues and reject, defer or throttle new work rather than allowing an unlimited backlog.
+### 5. Load shedding
+When the system is overloaded, reject lower-priority requests rather than allowing the entire application to become unresponsive.
+
+Concepts and tools:
+
+|Problem|Technique/tool|
+|---|---|
+|Too many concurrent requests|Thread pools|
+|Limited external resources|Semaphores|
+|Too many requests per user|Rate limiting / Bucket4j|
+|Overloaded workers|Bounded queues|
+|Overloaded application|Load shedding|
+|Resource exhaustion|Timeouts and bulkheads|
+|Temporary overload|Backpressure|
+
+One clarification: `async` doesn't automatically solve overload. Asynchronous programming changes how you wait for operations; it doesn't eliminate resource limits. You still need bounded concurrency and capacity management.
 # Concurrent modifications and optimistic locking
 What if:
 - user A loads an app
@@ -59,96 +105,6 @@ I would also implement pessimistic locking as an alternative and compare the two
 For example, use `SELECT ... FOR UPDATE` to lock a task while a transaction modifies it.
 
 This is a particularly useful exercise because you'll understand that Java synchronization and database locking solve different problems.
-# Concurrent processing of multiple tasks
-When a lot of requests arrive simultaneously, we can have multiple workers to process them concurrently.
-
-Each worker communicates with the mock payment provider.
-
-You could implement a simple worker pool using Java's `ExecutorService` and a shared queue.
-
-Initially, you could have just one application with multiple worker threads.
-
-What you learn:
-- Threads and thread pools.    
-- Producer-consumer pattern.    
-- Blocking queues.    
-- Synchronization.    
-- Race conditions.    
-- Thread safety.    
-- Atomic operations.    
-- Database locking.    
-
-One particularly interesting problem:
->Two workers accidentally attempt to process the same payment.
-
-How do you prevent that? You could introduce:
-- Atomic database updates.    
-- Pessimistic locking.    
-- Optimistic locking.    
-- Unique constraints.    
-
-These techniques are widely applicable to backend systems.
-## Handling too many incoming requests
-This is another thing I'd definitely implement.
-
-Imagine 10,000 requests arrive within a few seconds.
-
-You don't want to create an unlimited number of threads or overload your database.
-
-Introduce several mechanisms.
-1. Thread pool
-
-Use a bounded thread pool to limit concurrent execution.
-
-For example:
-```
-Incoming requests: 10,000
-
-Worker threads: 20
-Maximum queued requests: 100
-
-Remaining requests:
-  Rejected or deferred
-```
-
-In Spring MVC, learn how request handling uses the servlet container's thread pool. Then experiment with a separate `ThreadPoolExecutor` for background tasks.
-
-2. Semaphores
-Suppose your backend can safely handle only 10 simultaneous calls to an external service.
-
-Use a semaphore to limit concurrent access.
-
-3. Rate limiting
-Limit requests per user or API key.
-
-For example:
-```
-Maximum 100 requests per minute per user.
-```
-
-You can implement a token bucket algorithm or use Bucket4j.
-
-4. Backpressure
-Suppose background tasks are arriving faster than workers can process them.
-
-Use bounded queues and reject, defer or throttle new work rather than allowing an unlimited backlog.
-
-5. Load shedding
-When the system is overloaded, reject lower-priority requests rather than allowing the entire application to become unresponsive.
-
-Concepts and tools:
-
-|Problem|Technique/tool|
-|---|---|
-|Too many concurrent requests|Thread pools|
-|Limited external resources|Semaphores|
-|Too many requests per user|Rate limiting / Bucket4j|
-|Overloaded workers|Bounded queues|
-|Overloaded application|Load shedding|
-|Resource exhaustion|Timeouts and bulkheads|
-|Temporary overload|Backpressure|
-
-One clarification: `async` doesn't automatically solve overload. Asynchronous programming changes how you wait for operations; it doesn't eliminate resource limits. You still need bounded concurrency and capacity management.
 # Concurrent bulk operations and transactions
 Suppose a user selects 20 tasks and clicks "Mark as completed".
 
@@ -353,3 +309,6 @@ Client clocks can be inaccurate or differently synchronized. Use database versio
 |Collaborative editing|CRDTs or operational transformation|
 
 Note: Consensus and conflict resolution are different problems. Raft helps nodes agree on an ordered sequence of operations. CRDTs help independently modified data converge without necessarily requiring a central leader.
+# Other ideas (to think about)
+- instead of loading all the data at once from backend (e.g. tasks), split it into loading different parts of data one by one. This might be needed when there is a lot of data to load.
+- other authentication mechanisms (e.g. SSO using a Google account)

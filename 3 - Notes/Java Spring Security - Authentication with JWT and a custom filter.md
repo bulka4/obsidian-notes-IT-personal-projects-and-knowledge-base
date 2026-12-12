@@ -43,7 +43,7 @@ When a client sends a request, then:
 ## 1. `SecurityFilterChain`
 [[Java Spring Security - Authentication with JWT and a custom filter - `SecurityFilterChain`]]
 
-`SecurityFilterChain` ([[Java Spring Security - Defining security rules (`SecurityFilterChain`)|link]]) is applied to determine how to handle every request.
+`SecurityFilterChain` ([[Java Spring Security - `SecurityFilterChain`|link]]) is applied to determine how to handle every request.
 
 For example:
 - which HTTP requests require authentication
@@ -61,7 +61,7 @@ It can process the request:
 	- This makes the principal of the `authentication` object (i.e. user's data) available to subsequent security filters and application code handling this request
 - Continue executing the remaining filters specified in the `SecurityFilterChain`
 ## 3. Route
-A proper route from the REST Controller ([[Java Spring MVC - Rest Controllers - Mapping HTTP requests to Java methods (`@GetMapping`)|link]]) now will handle the request.
+A proper route from the REST Controller ([[Java Spring MVC - Rest Controllers - Creating routes (`@GetMapping`)|link]]) now will handle the request.
 
 We have different logic for routes that require and don't require authentication (it was defined in the `SecurityFilterChain` which routes require):
 ### 3.1 Routes that require authentication

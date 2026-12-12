@@ -67,7 +67,7 @@ Imagine transferring money between two bank accounts:
 
 All three operations should succeed together, or none should happen.
 
-Java's Spring ecosystem has mature transaction management through @Transactional.
+Java's Spring ecosystem has mature transaction management through `@Transactional`.
 ```java
 @Transactional
 public void transferMoney(
@@ -81,7 +81,10 @@ public void transferMoney(
 }
 ```
 
-
 If an exception causes the transaction to roll back, the database changes can be reverted together.
 
 Python also supports database transactions, so this isn't an exclusive Java capability. However, Spring makes this functionality particularly convenient to integrate into large applications.
+## Spring automatically uses classes when needed
+Using Spring, we can just define classes and Spring will automatically use them when they are needed, we don't need to use them explicitly in code what makes the code shorter and easier to understand.
+
+This is so called dependency injection ([[Java Spring - Dependency injection|link]]).

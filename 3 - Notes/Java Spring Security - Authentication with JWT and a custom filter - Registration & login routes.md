@@ -7,7 +7,7 @@ During registration & login:
 - `SecurityFilterChain` ([[Java Spring Security - Authentication with JWT and a custom filter - `SecurityFilterChain`|link]]) and Custom JWT filter (the `JwtAuthenticationFilter` class) ([[Java Spring Security - Authentication with JWT and a custom filter - JWT filter|link]]) are applied just like in case of routes that require authentication but:
 	- the filter checks whether a token is provided (using `header != null && header.startsWith("Bearer ")`)
 	- the token is not provided, so the filter doesn't do anything, just goes to the next filter using `filterChain.doFilter(request, response);`
-- Registration or Login route from the `AuthController` REST controller class ([[Java Spring MVC - Rest Controllers - Mapping HTTP requests to Java methods (`@GetMapping`)|link]]) is executed
+- Registration or Login route from the `AuthController` REST controller class ([[Java Spring MVC - Rest Controllers - Creating routes (`@GetMapping`)|link]]) is executed
 # Controller class
 Registration and login routes are defined within the `AuthController` REST controller class ([[Java Spring MVC - Rest Controllers - Rest Controller (`@RestController`)|link]]):
 ```java

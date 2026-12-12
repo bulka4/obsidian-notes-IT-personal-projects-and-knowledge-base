@@ -118,9 +118,4 @@ Idempotency-Key: unique-request-id
 
 This is critical in payment systems and distributed systems.
 # API documentation-first design
-Use tools like OpenAPI Specification to define APIs formally.
-
-Benefits:
-- Shared contract between backend and frontend
-- Auto-generated docs and clients
-- Easier testing and validation
+[[Backend Engineering - API design principles - API documentation]]

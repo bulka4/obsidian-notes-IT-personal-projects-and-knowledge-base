@@ -3,6 +3,9 @@ Tags: [[__Software_Engineering]]
 
 This is a collection of notes related to software engineering.
 
+# High-level overview notes
+Notes covering very broad topics which relate to many other, detailed notes:
+1. [[Software Engineering - Web Application Architecture and Engineering Practices]]
 # Business modelling
 [[_IT_Business_Modelling]]
 # General concepts
@@ -158,25 +161,44 @@ Less important:
 # Concurrency and parallelism
 1. [[Software Engineering - Concurrency]]
 	Important:
-	1. [[Software Engineering - Concurrency - Parallelism]]
-	2. [[Software Engineering - Concurrency - Threads & processes]]
-	3. [[Software Engineering - Concurrency - Shared resources]]
-	4. [[Software Engineering - Concurrency - Critical section]]
-	5. [[Software Engineering - Concurrency - Locks]]
-		1. [[Software Engineering - Concurrency - Mutex]]
-		2. [[Software Engineering - Concurrency - Read-write lock]]
-		3. [[Software Engineering - Concurrency - Distributed lock]]
-	6. [[Software Engineering - Concurrency - Semaphores]]
-	7. [[Software Engineering - Concurrency - Synchronization bugs]]
-		1. [[Software Engineering - Concurrency - Race conditions]]
-		2. [[Software Engineering - Concurrency - Deadlocks]]
-		3. [[Software Engineering - Concurrency - Concurrency anomaly]]
-	
-	Less important:
-	1. [[Software Engineering - Concurrency - Condition variables]]
-	2. [[Software Engineering - Concurrency - Monitors]]
-	3. [[Software Engineering - Concurrency - Actor model]]
-	4. [[Software Engineering - Concurrency - Deterministic schedulers]]
+	1. [[Software Engineering - Concurrency - Parallelism|Parallelism]] 
+	2. [[Software Engineering - Concurrency - Threads & processes|Threads & processes]] 
+	3. [[Software Engineering - Concurrency - Shared resources|Shared resources]] 
+	4. [[Software Engineering - Concurrency - Critical section|Critical section]] 
+	5. [[Software Engineering - Concurrency - Locks|Locks]] 
+		1. [[Software Engineering - Concurrency - Mutex|Mutex]] 
+		2. [[Software Engineering - Concurrency - Read-write lock|Read-write lock]] 
+		3. [[Software Engineering - Concurrency - Distributed lock|Distributed lock]] 
+	6. [[Software Engineering - Concurrency - Semaphores|Semaphores]] 
+	7. [[Software Engineering - Concurrency - Thread pools|Thread pools]] 
+	8. [[Software Engineering - Concurrency - Synchronization bugs|Synchronization bugs]] 
+		1. [[Software Engineering - Concurrency - Lost notification|Lost notification]] 
+		2. [[Software Engineering - Concurrency - Incorrect lock usage|Incorrect lock usage]] 
+		3. [[Software Engineering - Concurrency - Visibility problems|Visibility problems]] 
+		4. [[Software Engineering - Concurrency - Race conditions|Race conditions]] 
+			1. [[Software Engineering - Concurrency - Race conditions - Lost update|Lost update]] 
+			2. [[Software Engineering - Concurrency - Race conditions - Duplicate processing|Duplicate processing]] 
+			3. [[Software Engineering - Concurrency - Race conditions - Out-of-order operations|Out-of-order operations]] 
+		5. [[Software Engineering - Concurrency - Deadlocks|Deadlocks]] 
+		6. [[Software Engineering - Concurrency - Concurrency anomaly|Concurrency anomaly]] 
+			1. [[Software Engineering - Concurrency - Concurrency anomaly - Inconsistent reads|Inconsistent reads]] 
+	9. [[Software Engineering - Concurrency - Techniques|Concurrency - Techniques]] 
+		1. [[Software Engineering - Concurrency - Techniques - Task queue and scheduling|Task queue and scheduling]] 
+			1. [[Software Engineering - Concurrency - Techniques - Task queue and scheduling - To do app example|To do app example]] 
+		2. [[Software Engineering - Concurrency - Techniques - Coordinating multiple asynchronous operations|Coordinating multiple asynchronous operations]] 
+		3. [[Software Engineering - Concurrency - Techniques - Optimistic locking|Optimistic locking]] 
+		4. [[Software Engineering - Concurrency - Techniques - Pessimistic locking|Pessimistic locking]] 
+		5. [[Software Engineering - Concurrency - Techniques - Transaction isolation|Transaction isolation]] 
+		6. [[Software Engineering - Concurrency - Techniques - Using an idempotency key|Using an idempotency key]] 
+		7. [[Software Engineering - Concurrency - Techniques - Preventing out-of-order changes in UI|Preventing out-of-order changes in UI]] 
+		8. [[Software Engineering - Concurrency - Techniques - Preventing submitting the same request before the previous was finished|Preventing submitting the same request before the previous was finished]] 
+	10. [[Software Engineering - Concurrency - Example problems and solutions|Example problems and solutions]] 
+		
+		Less important:
+	11. [[Software Engineering - Concurrency - Condition variables]]
+	12. [[Software Engineering - Concurrency - Monitors]]
+	13. [[Software Engineering - Concurrency - Actor model]]
+	14. [[Software Engineering - Concurrency - Deterministic schedulers]]
 ## Concurrency patterns
 1. [[Software Engineering - Concurrency patterns - Reactor]]
 2. [[Software Engineering - Concurrency patterns - Optimistic Concurrency Control (OCC)]]
@@ -280,7 +302,7 @@ Important:
 - Event-driven systems:
 	- [[_Kafka]]
 - Programming languages
-	1. [[_Python]]
+	1. [[__Programming_languages]]
 # Projects to do
 - [[Software Engineering - Projects to do]]
 	- [[Software Engineering - Projects to do - Data and ML platform]]

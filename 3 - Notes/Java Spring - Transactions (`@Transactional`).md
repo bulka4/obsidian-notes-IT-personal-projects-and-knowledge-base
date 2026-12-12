@@ -7,8 +7,8 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring]]
 It is part of Spring's Transaction Management functionality. It is closely related to Spring Core because Spring uses its IoC container and proxies to implement it.
 
 A transaction is a group of operations that should be treated as one (either all operations completes or none takes effect).
-# How does `@Transactional` work?
-Imagine you have a service:
+# How it works
+We define it like that:
 ```java
 @Service
 public class TransferService {
@@ -21,26 +21,21 @@ public class TransferService {
 }
 ```
 
-When another Spring bean calls `transfer()`, Spring manages the transaction around the method.
+We can perform multiple operations on a database using different Java methods and they can be rolled back (if that database supports transactions). The database will perform the roll back, not Spring. Spring just uses database's transactional mechanism.
 
-Conceptually, Spring does something like this:
-```java
-public void transfer(Long fromId, Long toId, BigDecimal amount) {
-    beginTransaction();
+| Responsibility                        | Who handles it?                 |
+| ------------------------------------- | ------------------------------- |
+| Starting a transaction                | Spring                          |
+| Tracking transaction boundaries       | Spring                          |
+| Coordinating database operations      | Spring transaction manager      |
+| Executing SQL                         | Database via JDBC/JPA           |
+| Deciding whether rollback is required | Spring, based on rollback rules |
+| Actually undoing database changes     | Database                        |
+| Committing changes                    | Database, coordinated by Spring |
+# Non-database operations
+If we include in a transaction method other methods that are not database operations, they will not be rolled back (they will be skipped).
 
-    try {
-        accountRepository.subtractBalance(fromId, amount);
-        accountRepository.addBalance(toId, amount);
-
-        commitTransaction();
-    } catch (Exception e) {
-        rollbackTransaction();
-        throw e;
-    }
-}
-```
-
-This is conceptual code, not what Spring literally generates.
+If a non-database operation throws an exception, it can cause the entire transaction method to be rolled back (but non-database operations will be skipped, not rolled-back).
 # How does Spring implement this?
 This is where Spring proxies come into play.
 
@@ -124,22 +119,3 @@ For example, a database transaction cannot automatically roll back an email that
 
 3. Transactions need transaction infrastructure.
 Spring needs an appropriate transaction manager, such as `JpaTransactionManager` for JPA or `DataSourceTransactionManager` for JDBC. Spring Boot often configures this automatically when the relevant dependencies are present.
-# What operations can be included?
-With a typical Spring application using JPA and `@Transactional`, you can include operations such as:
-
-|Operation|Covered by database transaction?|
-|---|---|
-|Insert a database record|Yes|
-|Update a database record|Yes|
-|Delete a database record|Yes|
-|Read database records|Yes|
-|Execute SQL queries|Yes|
-|Modify multiple database tables|Yes|
-|Call another Java method|Not inherently; only its database operations may participate|
-|Calculate something in Java|No transactional effect|
-|Send an HTTP request|No|
-|Send an email|No|
-|Write a file|No|
-|Publish a message to a queue|Not automatically|
-## What if we include unsupported operation
-If we include unsupported operation in a transaction, the code will be executed but effects will not be rolled back.

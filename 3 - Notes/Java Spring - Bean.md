@@ -87,7 +87,7 @@ Spring automatically finds a `UserRepository` bean and injects it. This is so ca
 ## **2. Constructor arguments that are not beans**
 When arguments are not beans, for example, a `String`, `int`, or other configuration value, there are two options:
 ### 2.a Use `application.properties` and `@Value`
-We can use `application.properties` and `@Value` annotation:
+We can use `application.properties` and `@Value` ([[Java Spring - Bean - Providing constructor arguments with `@Value`|link]]) annotation:
 ```java
 @Component
 public class AuthService {

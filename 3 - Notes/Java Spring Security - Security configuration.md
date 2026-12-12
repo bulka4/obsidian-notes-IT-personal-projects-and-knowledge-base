@@ -75,7 +75,7 @@ public class SecurityConfig {
 `@Configuration` marks the class as a source of Spring bean definitions that can be automatically injected as dependencies to other classes ([[Java Spring - Dependency injection|link]]).
 
 We create there methods that create objects (beans) that will be used by Spring Security automatically whenever needed, for example:
-- `SecurityFilterChain` - [[Java Spring Security - Defining security rules (`SecurityFilterChain`)|link]] 
+- `SecurityFilterChain` - [[Java Spring Security - `SecurityFilterChain`|link]] 
 - `PasswordEncoder` - [[Java Spring Security - `PasswordEncoder`|link]] 
 - `AuthenticationManager` - [[Java Spring Security - `AuthenticationManager` interface|link]] 
 # Dependency injection - Example
