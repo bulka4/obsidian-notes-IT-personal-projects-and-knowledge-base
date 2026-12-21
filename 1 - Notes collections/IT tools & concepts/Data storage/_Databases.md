@@ -1,7 +1,7 @@
 Tags: [[_Databases]]
 #Databases 
 
-# Notes
+# Introduction
 1. [[Databases]]
 	1. SQL:
 		1. [[SQL databases - Features]]
@@ -15,9 +15,11 @@ Tags: [[_Databases]]
 	4. [[Databases - Wide-Column databases]]
 	5. [[Graph Databases - Introduction]]
 	6. [[Databases - Time-Series Databases]]
-5. [[Databases - Data consistency]]
-6. [[Databases - Data integrity constraints]]
-7. [[Databases - Storage engine]]
+2. [[Databases - Data consistency]]
+3. [[Databases - Data integrity constraints]]
+4. [[Databases - Storage engine]]
+5. [[Databases - Migrations]]
+	1. [[Databases - Migrations implementation example - Flyway, Spring Data JPA, SQL]]
 # Types of workload
 1. [[Databases - Types of workload - OLTP]]
 2. [[Databases - Types of workload - OLAP]]

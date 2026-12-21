@@ -88,9 +88,6 @@ Other styles:
 	3. [[Software Engineering - Architecture patterns - Event sourcing]]
 		1. [[Software Engineering - Event sourcing - Event schema evolution]]
 		2. [[Software Engineering - Event sourcing - Event replay]]
-	4. [[Software Engineering - Architecture patterns - Saga]]
-		- [[Software Engineering - Saga pattern - Choreography (event-driven) type]]
-		- [[Software Engineering - Saga pattern - Orchestration type]]
 ## Software composition & modularity
 Important:
 1. [[Software Engineering - Plugins]]
@@ -169,9 +166,7 @@ Less important:
 		1. [[Software Engineering - Concurrency - Mutex|Mutex]] 
 		2. [[Software Engineering - Concurrency - Read-write lock|Read-write lock]] 
 		3. [[Software Engineering - Concurrency - Distributed lock|Distributed lock]] 
-	6. [[Software Engineering - Concurrency - Semaphores|Semaphores]] 
-	7. [[Software Engineering - Concurrency - Thread pools|Thread pools]] 
-	8. [[Software Engineering - Concurrency - Synchronization bugs|Synchronization bugs]] 
+	6. [[Software Engineering - Concurrency - Synchronization bugs|Synchronization bugs]] 
 		1. [[Software Engineering - Concurrency - Lost notification|Lost notification]] 
 		2. [[Software Engineering - Concurrency - Incorrect lock usage|Incorrect lock usage]] 
 		3. [[Software Engineering - Concurrency - Visibility problems|Visibility problems]] 
@@ -182,16 +177,18 @@ Less important:
 		5. [[Software Engineering - Concurrency - Deadlocks|Deadlocks]] 
 		6. [[Software Engineering - Concurrency - Concurrency anomaly|Concurrency anomaly]] 
 			1. [[Software Engineering - Concurrency - Concurrency anomaly - Inconsistent reads|Inconsistent reads]] 
-	9. [[Software Engineering - Concurrency - Techniques|Concurrency - Techniques]] 
-		1. [[Software Engineering - Concurrency - Techniques - Task queue and scheduling|Task queue and scheduling]] 
+	7. [[Software Engineering - Concurrency - Techniques|Concurrency - Techniques]] 
+		1. [[Software Engineering - Concurrency - Techniques - Semaphores|Semaphores]] 
+		2. [[Software Engineering - Concurrency - Techniques - Thread pools|Thread pools]] 
+		3. [[Software Engineering - Concurrency - Techniques - Task queue and scheduling|Task queue and scheduling]] 
 			1. [[Software Engineering - Concurrency - Techniques - Task queue and scheduling - To do app example|To do app example]] 
-		2. [[Software Engineering - Concurrency - Techniques - Coordinating multiple asynchronous operations|Coordinating multiple asynchronous operations]] 
-		3. [[Software Engineering - Concurrency - Techniques - Optimistic locking|Optimistic locking]] 
-		4. [[Software Engineering - Concurrency - Techniques - Pessimistic locking|Pessimistic locking]] 
-		5. [[Software Engineering - Concurrency - Techniques - Transaction isolation|Transaction isolation]] 
-		6. [[Software Engineering - Concurrency - Techniques - Using an idempotency key|Using an idempotency key]] 
-		7. [[Software Engineering - Concurrency - Techniques - Preventing out-of-order changes in UI|Preventing out-of-order changes in UI]] 
-		8. [[Software Engineering - Concurrency - Techniques - Preventing submitting the same request before the previous was finished|Preventing submitting the same request before the previous was finished]] 
+		4. [[Software Engineering - Concurrency - Techniques - Coordinating multiple asynchronous operations|Coordinating multiple asynchronous operations]] 
+		5. [[Software Engineering - Concurrency - Techniques - Optimistic locking|Optimistic locking]] 
+		6. [[Software Engineering - Concurrency - Techniques - Pessimistic locking|Pessimistic locking]] 
+		7. [[Software Engineering - Concurrency - Techniques - Transaction isolation|Transaction isolation]] 
+		8. [[Software Engineering - Concurrency - Techniques - Using an idempotency key|Using an idempotency key]] 
+		9. [[Software Engineering - Concurrency - Techniques - Preventing out-of-order changes in UI|Preventing out-of-order changes in UI]] 
+		10. [[Software Engineering - Concurrency - Techniques - Preventing submitting the same request before the previous was finished|Preventing submitting the same request before the previous was finished]] 
 	10. [[Software Engineering - Concurrency - Example problems and solutions|Example problems and solutions]] 
 		
 		Less important:
@@ -201,9 +198,8 @@ Less important:
 	14. [[Software Engineering - Concurrency - Deterministic schedulers]]
 ## Concurrency patterns
 1. [[Software Engineering - Concurrency patterns - Reactor]]
-2. [[Software Engineering - Concurrency patterns - Optimistic Concurrency Control (OCC)]]
-3. Proactor pattern
-4. Thread pool pattern
+2. Proactor pattern
+3. Thread pool pattern
 ## Asynchronous programming
 Important:
 1. [[Software Engineering - Async programming models]]
@@ -227,7 +223,7 @@ Important:
 ## Fault tolerance
 1. [[Software Engineering - Fault tolerance]]
 	1. [[Software Engineering - Fault tolerance - Timeouts]]
-	2. [[Software Engineering - Fault tolerance - Retries with backoff]]
+	2. [[Software Engineering - Fault tolerance - Retries with exponential backoff]]
 	3. [[Software Engineering - Fault tolerance - Circuit breakers]]
 	4. [[Software Engineering - Fault tolerance - Idempotency]]
 	5. [[Software Engineering - Fault tolerance - Bulkheads]]

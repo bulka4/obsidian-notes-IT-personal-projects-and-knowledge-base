@@ -96,7 +96,7 @@ This is an app allowing users to create a to do list with tasks and adding statu
 	- user A wants to update task X (but doesn't see the update made by the user B because didn't refresh the app)
 	- if user A completed the update, then update made by the user B is lost
 	
-	try to use OCC ([[Software Engineering - Concurrency patterns - Optimistic Concurrency Control (OCC)|link]])
+	try to use optimistic locking ([[Software Engineering - Concurrency - Techniques - Optimistic locking|link]])
 ### Other things to implement
 - Code testing
 

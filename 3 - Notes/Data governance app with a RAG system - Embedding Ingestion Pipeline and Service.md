@@ -136,7 +136,7 @@ Embeddings are generated using the `ONNXEmbeddingModel` class.
 # Error handling
 Ideas for error handling, not implemented yet.
 ## Retries
-For the embedding ingestion pipeline, in case of failures, we could use retries with backoff ([[Software Engineering - Fault tolerance - Retries with backoff|link]]) or circuit breakers ([[Software Engineering - Fault tolerance - Circuit breakers|link]]).
+For the embedding ingestion pipeline, in case of failures, we could use retries with backoff ([[Software Engineering - Fault tolerance - Retries with exponential backoff|link]]) or circuit breakers ([[Software Engineering - Fault tolerance - Circuit breakers|link]]).
 ## Idempotency
 We should make the embedding ingestion pipeline ([[Data governance app with a RAG system - Embedding Ingestion Pipeline and Service|link]]) idempotent as Kafka's messages can be processed twice (as described here - [[Kafka - Consumers - Processing a message multiple times|link]]).
 

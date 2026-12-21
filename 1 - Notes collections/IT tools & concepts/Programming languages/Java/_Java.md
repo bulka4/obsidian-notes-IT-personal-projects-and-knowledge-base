@@ -50,6 +50,7 @@ This is a collection of documents related to Java.
 2. [[Java - Creating objects of classes]]
 3. [[Java - Methods]]
 	1. [[Java - Generic methods]]
+	2. [[Java - A method (function) as an argument for another method]]
 4. [[Java - Annotations]]
 5. [[Java - Overloaded methods]]
 6. [[Java - Class constructors]]
@@ -86,10 +87,15 @@ This is a collection of documents related to Java.
 ## Servlet API
 [[_Java_Servlet]]
 ## Others
-### Concurrency tools
-1. [[Java - Concurrency tools - AtomicInteger]]
-2. [[Java - Concurrency tools - Synchronized]]
-3. [[Java - Concurrency tools - Semaphores]]
+1. [[Java - Rate limiting]]
+	1. [[Java - Rate limiting - Guava RateLimiter]]
+	2. [[Java - Rate limiting - Bucket4j]]
+2. Concurrency tools
+	1. [[Java - Concurrency tools - AtomicInteger]]
+	2. [[Java - Concurrency tools - Synchronized]]
+	3. [[Java - Concurrency tools - Semaphores]]
+## Code testing
+1. [[_Java_Code_Testing]]
 # Debugging
 1. [[Java - Debugging - Logging]]
 # Questions

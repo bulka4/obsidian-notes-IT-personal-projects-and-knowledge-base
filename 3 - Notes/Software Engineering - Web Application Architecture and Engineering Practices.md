@@ -74,7 +74,7 @@ Relevant concepts:
 - Software Engineering - Concurrency patterns
 - [[Software Engineering - Concurrency - Race conditions]]
 - [[Software Engineering - Concurrency - Locks]]
-- [[Software Engineering - Concurrency patterns - Optimistic Concurrency Control (OCC)]]
+- [[Software Engineering - Concurrency - Techniques - Optimistic locking]]
 # 5. Distributed systems and reliability
 Web applications often consist of multiple processes or services running on different machines. This introduces challenges that do not necessarily exist in a single-process application.
 
@@ -98,7 +98,7 @@ Relevant concepts:
 - [[Software Engineering - Fault tolerance]]
 - [[Backend Engineering - Distributed systems - Consistency models]]
 - Backend Engineering - Data Consistency Patterns (distributed transactions)
-- [[Software Engineering - Architecture patterns - Saga]]
+- [[Backend Engineering - Data Consistency Patterns - Saga]]
 # 6. Data storage and performance
 Applications need to persist and retrieve data efficiently. Database design and performance optimization become particularly important as data volumes and request traffic increase.
 

@@ -11,6 +11,7 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring_Data]] [[_Java_Spring
 	2. [[Java Spring Data JPA - Entity - Specifying columns]]
 	3. [[Java Spring Data JPA - Entity - `@Enumerated`]]
 	4. [[Java Spring Data JPA - Entity - Relationships (`@JoinColumn`)]]
+3. [[Java Spring Data JPA - Pagination]]
 # Concurrency
 1. [[Java Spring Data - Optimistic locking with `@Version`]]
 2. [[Java Spring Data - Pessimistic locking with `@Lock`]]

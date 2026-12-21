@@ -20,7 +20,7 @@ More information can be found here - [[Software Engineering - Concurrency - Lock
 # Semaphores
 A semaphore is a synchronization mechanism that controls how many execution paths ([[Software Engineering - Execution path|link]]) / threads / services can access a resource at the same time. This can refer to threads within a single application or to multiple applications.
 
-More information can be found here - [[Software Engineering - Concurrency - Semaphores]].
+More information can be found here - [[Software Engineering - Concurrency - Techniques - Semaphores]].
 # Synchronization bugs
 Synchronization bugs are bugs caused by incorrect coordination between concurrent operations (threads, processes, coroutines, distributed nodes).
 
@@ -54,7 +54,7 @@ Types of synchronization bugs. include:
 	2. [[Software Engineering - Concurrency - Read-write lock]]
 	3. [[Software Engineering - Concurrency - Distributed lock]]
 6. [[Software Engineering - Concurrency - Condition variables]]
-7. [[Software Engineering - Concurrency - Semaphores]]
+7. [[Software Engineering - Concurrency - Techniques - Semaphores]]
 8. [[Software Engineering - Concurrency - Monitors]]
 9. [[Software Engineering - Concurrency - Actor model]]
 10. [[Software Engineering - Concurrency - Synchronization bugs]]

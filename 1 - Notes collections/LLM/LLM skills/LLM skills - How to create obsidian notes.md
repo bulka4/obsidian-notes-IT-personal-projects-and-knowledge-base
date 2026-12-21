@@ -1,0 +1,22 @@
+Create notes such that:
+- use a markdown format compatible with obsidian
+- each note:
+	- is for one topic
+	- is independent but related to others
+	- I want to be able to refer to those notes in other notes
+	- Include links to other notes when suitable in the obsidian format - `[[note_title|link]]` 
+- avoid duplicating information
+	- you can explain the same thing in multiple places but only in one place explain it in details. 
+	- Instead of explaining something in detail second time, add a link to another note where this is explained in detail.
+- keep notes general, not related to just one use case but add use cases as examples
+- style:
+	- don't make headers bold
+	- avoid empty lines before a code section, a header, a bullet list
+- when writing code, indicate the language name next to ```
+- add numbers to note titles indicating a recommended order of reading
+	- if there are different groups of notes, on different topics, use numbers to indicate which note belong to which topic, for example: 
+		- `1. Topic 1 - Introduction`
+			- `1.1. Topic 1 - subnote`
+		- `2. Topic 2 - Introduction`
+			- `2.1 Topic 2 - subnote`
+- send me each note in a separate file to download

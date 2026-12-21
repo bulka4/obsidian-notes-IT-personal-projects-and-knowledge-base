@@ -9,38 +9,6 @@ Tracing is a monitoring technique used to understand what happens to a single re
 We say:
 - perform / implement tracing
 - collect traces / tracing data
-# Monolithic vs distributed tracing
-## Monolithic
-In a monolithic application, one request usually goes through one process:
-```
-User → Application → Database
-```
-
-Tracing will show us how much time different functions within a single application took:
-```
-Request
- ├─ authenticateUser()     10 ms
- ├─ calculatePrice()       50 ms
- ├─ queryDatabase()       200 ms  ← bottleneck
- └─ generateResponse()     20 ms
-```
-## Distributed
-In a microservices system, the same request may travel through many services and tracing will show us how much time each service took to process the request:
-```
-User
- |
-API Gateway        <- 10ms
- |
-Auth Service       <- 20ms
- |
-Order Service      <- 50ms
- |
-Payment Service    <- 1000ms
- |
-Inventory Service  <- 30ms
- |
-Database           <- 10ms
-```
 # Why it is needed
 Thanks to tracing we know why the system is slow, which components exactly are slow.
 # Trace
@@ -69,6 +37,8 @@ The trace tells us:
 # Span
 A span represents one operation inside a trace.
 
+A span without a parent is a root span. A span can contain child spans.
+
 Example:
 ```
 Span 1: API Gateway        20 ms
@@ -80,13 +50,46 @@ Span 4: Database query     40 ms
 A trace is made of many spans.
 
 A span contains information like:
-- service name
-- operation name
-- start time
-- end time
-- duration
+- **Span ID**: unique identifier for this span.
+- **Trace ID**: identifies the trace to which it belongs.
+- **Parent Span ID**: identifies the span that caused this span, when there is a parent.
+- **Name**: operation name, such as `POST /api/tasks` or `TaskService.createTask`.
+- **Start and end timestamps**: used to calculate duration.
+- **Attributes**: structured key-value metadata, such as HTTP method or task operation.
+- **Events**: timestamped events within the span.
+- **Status**: whether the operation succeeded or failed.
+- service and operation name
 - errors
 - metadata (tags)
+## Span attributes and events
+Use attributes for information that describes the operation, for example:
+- `http.request.method = POST`
+- `http.route = /api/tasks`
+- `app.operation = create_task`
+
+Use events for something that happened at a particular point during a span, for example `task.validation.completed`.
+
+Avoid high-cardinality or sensitive attributes. Do not record passwords, JWTs, authorization headers, full request bodies, or personal data without a clear, safe reason.
+# Trace context
+Trace context is the information required to continue a trace in another execution context or service. It commonly includes the Trace ID and the current Span ID.
+
+The W3C Trace Context standard defines HTTP headers:
+- `traceparent`: carries the trace ID, parent ID and trace flags.
+- `tracestate`: optional vendor-specific tracing information.
+
+A simplified `traceparent` example:
+```text
+00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01
+```
+
+The fields are:
+```text
+version-trace-id-parent-id-trace-flags
+```
+
+The receiving service uses the incoming context as the parent context for its server-side operation. It creates a new span ID while preserving the trace ID.
+
+Trace IDs are for correlation, not authentication or authorization. Never trust them as proof of user identity.
 # How tracing works
 When we have multiple services making calls to each other:
 ```

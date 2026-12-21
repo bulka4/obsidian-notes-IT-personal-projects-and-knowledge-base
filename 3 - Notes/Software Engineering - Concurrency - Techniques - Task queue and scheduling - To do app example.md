@@ -2,7 +2,13 @@ Tags: [[__Software_Engineering]]
 #SoftwareEngineering 
 
 # Introduction
-This is an example of how to implement a task queue and scheduling ([[Software Engineering - Concurrency - Techniques - Task queue and scheduling|link]]) in an app for creating a to-do list with tasks.
+This is an example of how to implement a task queue and scheduling ([[Software Engineering - Concurrency - Techniques - Task queue and scheduling|link]]) in an app for creating a to-do list with tasks. 
+
+The purpose is to limit the number of requests that the backend process simultaneously.
+
+This can be implemented in two different ways:
+- In the frontend - limit the number of requests sent at once to the backend
+- In the backend - limit the number of requests that the backend processes at once when it receives too many of them
 ## 1. Frontend scheduler using a concurrency limit
 ### Option A: Use a library
 A popular library for this is p-limit.
@@ -123,7 +129,7 @@ function deleteTask(taskId: number) {
 ## 2. Backend scheduler in Spring Boot
 There are several approaches.
 ### Option A: Bounded thread pool
-Spring can use a `ThreadPoolTaskExecutor` with a fixed number of worker threads and a bounded queue.
+Spring can use a `ThreadPoolTaskExecutor` ([[Java Spring - Creating a thread pool with `@Async`|link]]) with a fixed number of worker threads and a bounded queue.
 
 For example:
 ```java

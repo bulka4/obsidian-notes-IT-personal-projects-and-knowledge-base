@@ -38,3 +38,5 @@ publishes event to Kafka / broker
 
 Used with:
 - Apache Kafka
+# Examples
+- [[To-do app - Transactions - Delete tasks + update statistics + send event - Outbox pattern]]

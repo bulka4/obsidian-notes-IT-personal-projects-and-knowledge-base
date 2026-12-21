@@ -18,3 +18,5 @@ Tags: [[__Frontend_engineering]] [[_React]]
 # HTML
 1. [[React HTML - Submit a form]]
 2. [[React HTML - `useRef` - Get a value of an element in an event handler of another element]]
+# Code testing
+1. [[React - Code Testing - `render()`]]

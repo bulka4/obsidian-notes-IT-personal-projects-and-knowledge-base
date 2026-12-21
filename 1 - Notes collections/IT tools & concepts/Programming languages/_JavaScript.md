@@ -29,9 +29,23 @@ Tags: [[_JavaScript]] [[__Programming_languages]]
 	1. [[JavaScript - `Promise.all()`]]
 	2. [[JavaScript - `Promise.allSettled()`]]
 	3. [[JavaScript - `Promise.race()`]]
+# Code testing
+1. [[JavaScript - Code Testing - Vitest]]
+	1. [[JavaScript - Code Testing - Vitest - Defining tests and checking results]]
+	2. [[JavaScript - Code Testing - Vitest - Mock functions - `vi.fn()`]]
+		1. [[JavaScript - Code Testing - Vitest - `vi.fn().mockResolvedValue()`]]
+	3. [[JavaScript - Code Testing - Vitest - `expect()` and assertations]]
+2. [[JavaScript - Code Testing - Testing Library - Interacting with HTML (DOM) elements]]
+	1. [[JavaScript - Code Testing - Testing Library - Preparing a DOM environment]]
+	2. [[JavaScript - Code Testing - Finding HTML elements - `screen`]]
+	3. [[JavaScript - Code Testing - Simulating user interactions - `fireEvent`]]
+	4. [[JavaScript - Code Testing - Simulating user interactions - `userEvent`]]
+3. [[JavaScript - Code Testing - Waiting for asynchronous operations - `waitFor`]]
+
+End-to-end testing:
+1. [[JavaScript - Code Testing - Playwright]]
 # Debugging
 1. [[JavaScript - Debugging - Logging]]
-
 # Topics to explore
 1. EventEmitter
    ├── 2.1 EventEmitter concept

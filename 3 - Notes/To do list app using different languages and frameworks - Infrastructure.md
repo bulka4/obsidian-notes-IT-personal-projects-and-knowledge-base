@@ -78,8 +78,8 @@ To allow access services from a browser on a local machine, we need to properly 
 
 So the traffic goes like this: host port -> kind node (container) port -> pod port
 ## Docker image for interacting with kind
-[[To do list app using different languages and frameworks - Infrastructure - Docker image for interacting with kind]]
+[[To-do app - Infrastructure - Docker image for interacting with kind]]
 ## Mounting local files to the kubernetes pods
-We mount local files to the kubernetes pods as described here - [[To do list app using different languages and frameworks - Infrastructure - Mounting local files to the kubernetes pods]].
+We mount local files to the kubernetes pods as described here - [[To-do app - Infrastructure - Mounting local files to the kubernetes pods]].
 # Development and debugging
-More notes about setting up infra for development and debugging - [[To do list app using different languages and frameworks - Infrastructure - Setup for development and debugging]].
+More notes about setting up infra for development and debugging - [[To-do app - Infrastructure - Setup for development and debugging]].

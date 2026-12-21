@@ -7,7 +7,7 @@ Two clients read the same data and update it independently. One update overwrite
 Example: Two users edit the same task / document.
 
 Solutions:
-- Optimistic concurrency control (version numbers) ([[Software Engineering - Concurrency patterns - Optimistic Concurrency Control (OCC)|link]]).
+- Optimistic locking (version numbers) ([[Software Engineering - Concurrency - Techniques - Optimistic locking|link]]).
 - Pessimistic locking (lock the record while modifying it).
 ## Withdrawing money twice from the same bank account
 If we have in a bank account $100, and two processes want to withdraw money at the same time:

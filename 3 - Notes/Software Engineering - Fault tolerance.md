@@ -6,7 +6,7 @@ Fault tolerance is the ability of a system to continue working despite failures.
 # Handling errors
 To handle errors we can use:
 - **Timeouts** ([[Software Engineering - Fault tolerance - Timeouts|link]]) - Setting up a limit for how long a system waits for a response from another system. After that time, sending the request fails.
-- **Retries with backoff** ([[Software Engineering - Fault tolerance - Retries with backoff|link]]) - When a request fails, send another one after some time. After every request, we wait longer then previously.
+- **Retries with backoff** ([[Software Engineering - Fault tolerance - Retries with exponential backoff|link]]) - When a request fails, send another one after some time. After every request, we wait longer then previously.
 - **Circuit breakers** ([[Software Engineering - Fault tolerance - Circuit breakers|link]]) - When requests continue failing for a long time, then for some time, every time we want to make a request, we perform some other, alternative action instead
 - **Idempotency** ([[Software Engineering - Fault tolerance - Idempotency|link]]) - Performing the same operation multiple times has the same final effect as performing it once. This makes retries having a correct result.
 - **Bulkheads** ([[Software Engineering - Fault tolerance - Bulkheads|link]]) - Assign to services limits for how much resources they can use, preventing them from using too much
@@ -39,7 +39,7 @@ More information can be found here - [[Backend Engineering - Distributed systems
 More information about handling failures in event-driven systems - [[Software Engineering - Fault tolerance - Event-driven architecture]].
 # Related topics
 1. [[Software Engineering - Fault tolerance - Timeouts]]
-2. [[Software Engineering - Fault tolerance - Retries with backoff]]
+2. [[Software Engineering - Fault tolerance - Retries with exponential backoff]]
 3. [[Software Engineering - Fault tolerance - Circuit breakers]]
 4. [[Software Engineering - Fault tolerance - Idempotency]]
 5. [[Software Engineering - Fault tolerance - Bulkheads]]

@@ -2,7 +2,7 @@ Tags: [[_Java]] [[__Programming_languages]]
 #Java #ProgrammingLanguages 
 
 # Introduction
-To implement semaphores ([[Software Engineering - Concurrency - Semaphores|link]]), we can use the Java's built-in `Semaphore` class (`java.util.concurrent.Semaphore`). 
+To implement semaphores ([[Software Engineering - Concurrency - Techniques - Semaphores|link]]), we can use the Java's built-in `Semaphore` class (`java.util.concurrent.Semaphore`). 
 
 We can create a semaphore as a Spring bean and inject it into services that need to limit concurrent operations.
 # Create a semaphore bean

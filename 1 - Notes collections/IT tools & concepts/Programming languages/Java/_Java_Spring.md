@@ -25,5 +25,8 @@ Tags: [[_Java]] [[__Programming_languages]] [[_Java_Spring]]
 [[_Java_Spring_Web]]
 # Embedded Web Servers
 1. [[Java Spring - Embedded Web (HTTP) Servers - Introduction]]
+# Collecting metrics
+1. [[Java Spring - Actuator]]
+2. [[Java Spring - Micrometer]]
 # Debugging
 1. [[Java Spring - Debugging]]
